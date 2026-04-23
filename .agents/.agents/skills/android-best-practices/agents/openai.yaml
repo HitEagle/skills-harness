@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android Best Practices"
+  short_description: "Native Android performance, startup, memory, and build guidance"
+  default_prompt: "Use $android-best-practices to diagnose and improve Android performance, reliability, or build health."

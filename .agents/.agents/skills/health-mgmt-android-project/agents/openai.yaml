@@ -1,0 +1,7 @@
+interface:
+  display_name: "HealthMgmtForParent Android"
+  short_description: "Android repo guardrails for HealthMgmtForParent"
+  default_prompt: "Use $health-mgmt-android-project to apply HealthMgmtForParent Android repo guardrails while making this change."
+
+policy:
+  allow_implicit_invocation: true

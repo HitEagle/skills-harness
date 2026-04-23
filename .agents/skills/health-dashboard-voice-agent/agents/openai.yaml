@@ -1,0 +1,7 @@
+interface:
+  display_name: "HealthDashboard Voice Agent"
+  short_description: "Guidance for the dashboard voice/chat assistant"
+  default_prompt: "Use $health-dashboard-voice-agent to work on the HealthDashboard voice/chat assistant using the canonical docs and repo rule."
+
+policy:
+  allow_implicit_invocation: true

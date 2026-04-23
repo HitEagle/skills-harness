@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bilingual Lore Commit"
+  short_description: "Draft bilingual Lore commits and finalize git history"
+  default_prompt: "Use $bilingual-lore-commit to inspect the verified diff, draft an English and Chinese Lore commit message, and create the git commit."

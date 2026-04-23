@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android Modernization"
+  short_description: "Incremental Android modernization and brownfield refactor guidance"
+  default_prompt: "Use $android-modernization to plan or execute a safe incremental Android modernization."

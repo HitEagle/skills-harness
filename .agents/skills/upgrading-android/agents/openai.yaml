@@ -1,0 +1,4 @@
+interface:
+  display_name: "Upgrade Android"
+  short_description: "Android Gradle, Kotlin, SDK, dependency, and verification upgrade workflow"
+  default_prompt: "Use $upgrading-android to plan and execute an Android toolchain or platform upgrade."

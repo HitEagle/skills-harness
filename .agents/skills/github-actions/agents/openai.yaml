@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Actions Android"
+  short_description: "Android Gradle build artifacts and CI workflow patterns"
+  default_prompt: "Use $github-actions to set up Android GitHub Actions builds and download artifacts with gh or API."
